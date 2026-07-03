@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-03T11:27:43 SGT" name="Default suite" finished-at="2026-07-03T11:28:01 SGT" duration-ms="17922">
+    <groups>
+    </groups>
+    <test started-at="2026-07-03T11:27:43 SGT" name="Default test" finished-at="2026-07-03T11:28:01 SGT" duration-ms="17922">
+      <class name="com.zinkodevops.selenium_maven.eclipse.NewTest">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:43 SGT" name="beforeTest" finished-at="2026-07-03T11:27:44 SGT" duration-ms="855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="checkButtonText()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:44 SGT" name="checkButtonText" finished-at="2026-07-03T11:27:45 SGT" duration-ms="254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkButtonText -->
+        <test-method signature="checkFormGroupCount()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:45 SGT" name="checkFormGroupCount" finished-at="2026-07-03T11:27:45 SGT" duration-ms="231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkFormGroupCount -->
+        <test-method signature="checkId()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:45 SGT" name="checkId" finished-at="2026-07-03T11:27:45 SGT" duration-ms="397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkId -->
+        <test-method signature="checkInvalidLogin()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:45 SGT" name="checkInvalidLogin" finished-at="2026-07-03T11:27:45 SGT" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkInvalidLogin -->
+        <test-method signature="checkLoginContainerClassExist()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:45 SGT" name="checkLoginContainerClassExist" finished-at="2026-07-03T11:27:45 SGT" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkLoginContainerClassExist -->
+        <test-method signature="checkNavigation()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:45 SGT" name="checkNavigation" finished-at="2026-07-03T11:27:46 SGT" duration-ms="162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkNavigation -->
+        <test-method signature="checkProgressAfter3Seconds()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:46 SGT" name="checkProgressAfter3Seconds" finished-at="2026-07-03T11:27:49 SGT" duration-ms="3059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkProgressAfter3Seconds -->
+        <test-method signature="checkProgressBarByClass()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:49 SGT" name="checkProgressBarByClass" finished-at="2026-07-03T11:27:49 SGT" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkProgressBarByClass -->
+        <test-method signature="checkProgressBarById()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:49 SGT" name="checkProgressBarById" finished-at="2026-07-03T11:27:49 SGT" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkProgressBarById -->
+        <test-method signature="checkProgressBarInitiallyEmpty()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:49 SGT" name="checkProgressBarInitiallyEmpty" finished-at="2026-07-03T11:27:49 SGT" duration-ms="57" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkProgressBarInitiallyEmpty -->
+        <test-method signature="checkProgressEverySecond()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:27:49 SGT" name="checkProgressEverySecond" finished-at="2026-07-03T11:28:00 SGT" duration-ms="10942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkProgressEverySecond -->
+        <test-method signature="checkTitle()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:28:00 SGT" name="checkTitle" finished-at="2026-07-03T11:28:01 SGT" duration-ms="1139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkTitle -->
+        <test-method signature="checkValidLogin()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:28:01 SGT" name="checkValidLogin" finished-at="2026-07-03T11:28:01 SGT" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkValidLogin -->
+        <test-method signature="checkWebpageTitle()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:28:01 SGT" name="checkWebpageTitle" finished-at="2026-07-03T11:28:01 SGT" duration-ms="61" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkWebpageTitle -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:com.zinkodevops.selenium_maven.eclipse.NewTest@1d296da]" started-at="2026-07-03T11:28:01 SGT" name="afterTest" finished-at="2026-07-03T11:28:01 SGT" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- com.zinkodevops.selenium_maven.eclipse.NewTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
